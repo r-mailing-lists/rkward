@@ -96,6 +96,40 @@
       "thread_id": "thread-7361240c32f3",
       "thread_depth": 4,
       "month": "2026-11"
+    },
+    {
+      "id": "msg-0b329a5428a1",
+      "message_id": "<bug-529418-197475@http.bugs.kde.org/>",
+      "from_name": "Sebastian Weirich",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-11-25T16:58:07Z",
+      "subject": "[rkward] [Bug 529418] New: Console crashes instead of displaying an appropriate error message.",
+      "subject_clean": "[rkward] [Bug 529418] New: Console crashes instead of displaying an appropriate error message.",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=529418\n\n            Bug ID: 529418\n           Summary: Console crashes instead of displaying an appropriate\n                    error message.\n    Classification: Applications\n           Product: rkward\n      Version First unspecified\n       Reported In:\n          Platform: Other\n                OS: Linux\n            Status: REPORTED\n          Severity: normal\n          Priority: NOR\n         Component: R Console\n          Assignee: rkward-devel at kde.org\n          Reporter: sebastian.weirich at iqb.hu-berlin.de\n  Target Milestone: ---\n\nDESCRIPTION\nWhen I try to recode columns in a data.frame and make a syntax error (typo), an\nerror message usually appears in the console. RKWard also displays the error\nmessage, but then crashes. \n\nSTEPS TO REPRODUCE\nMinimal example: \n\nmat <- data.frame(M1 = c(0, 1, 2, NA), M2 = c(0, 3, 0, 1))\nitems <- grep(\"^M\", colnames(mat), value = TRUE)\n# syntax error in the line below\nfor (i in items) { mat[i] <- car::recode(mat[i], \"0=0; NA=NA; else=1\") }\n\n\nOBSERVED RESULT\nRKWard freezes with \n\nFehler in car::recode(mat[i], \"0=0; NA=NA; else=1\") : \n  'list' Objekt kann nicht in Typ 'double' umgewandelt werden\nFehler in options(warn = 1L, NULL) : ungültiges Argument\nFehler: C stack usage  140729402399868 is too close to the limit\n\nEXPECTED RESULT\n\nStarting the R concole directly from the terminal, I receive the expected error\nmessage \n\nFehler in car::recode(mat[i], \"0=0; NA=NA; else=1\") : \n  'list' Objekt kann nicht in Typ 'double' umgewandelt werden\n\nwithout the console crashing.\n\n\n\nSOFTWARE/OS VERSIONS\nOperating System: MX Linux 23.6 \nQt: 5.15.8\nKDE Frameworks: 5.103.0\nkf5-config: 1.0\n\nADDITIONAL INFORMATION\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=529418\n\n            Bug ID: 529418\n           Summary: Console crashes instead of displaying an appropriate\n                    error message.\n    Classification: ",
+      "thread_id": "thread-0b329a5428a1",
+      "thread_depth": 0,
+      "month": "2026-11"
+    },
+    {
+      "id": "msg-bec2989a910f",
+      "message_id": "<bug-529418-197475-5ZOW7nOUMO@http.bugs.kde.org/>",
+      "from_name": "Bug Janitor Service",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-11-25T17:33:05Z",
+      "subject": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "subject_clean": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "in_reply_to": "<bug-529418-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-529418-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=529418\n\nBug Janitor Service <bug-janitor at kde.org> changed:\n\n           What    |Removed                     |Added\n----------------------------------------------------------------------------\n           Severity|normal                      |crash\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=529418\n\nBug Janitor Service <bug-janitor at kde.org> changed:\n\n           What    |Removed                     |Added\n---------------------------------------------",
+      "thread_id": "thread-0b329a5428a1",
+      "thread_depth": 1,
+      "month": "2026-11"
     }
   ],
   "threads": [
@@ -111,6 +145,18 @@
       "started": "2026-11-05T06:20:00Z",
       "last_reply": "2026-11-17T17:52:00Z",
       "root_message_id": "msg-7361240c32f3"
+    },
+    {
+      "id": "thread-0b329a5428a1",
+      "subject": "[rkward] [Bug 529418] New: Console crashes instead of displaying an appropriate error message.",
+      "message_count": 2,
+      "participants": [
+        "Bug Janitor Service",
+        "Sebastian Weirich"
+      ],
+      "started": "2026-11-25T16:58:07Z",
+      "last_reply": "2026-11-25T17:33:05Z",
+      "root_message_id": "msg-0b329a5428a1"
     }
   ]
 }

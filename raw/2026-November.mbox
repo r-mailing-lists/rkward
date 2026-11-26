@@ -371,3 +371,96 @@ https://orcid.org/0000-0002-9496-2301
 An HTML attachment was scrubbed...
 URL: <http://mail.kde.org/pipermail/rkward/attachments/20261117/d936cb2b/attachment.htm>
 
+From bugzilla_noreply at kde.org  Wed Nov 25 16:58:07 2026
+From: bugzilla_noreply at kde.org (Sebastian Weirich)
+Date: Wed, 25 Nov 2026 16:58:07 +0000
+Subject: [rkward] [Bug 529418] New: Console crashes instead of displaying an
+ appropriate error message.
+Message-ID: <bug-529418-197475@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=529418
+
+            Bug ID: 529418
+           Summary: Console crashes instead of displaying an appropriate
+                    error message.
+    Classification: Applications
+           Product: rkward
+      Version First unspecified
+       Reported In:
+          Platform: Other
+                OS: Linux
+            Status: REPORTED
+          Severity: normal
+          Priority: NOR
+         Component: R Console
+          Assignee: rkward-devel at kde.org
+          Reporter: sebastian.weirich at iqb.hu-berlin.de
+  Target Milestone: ---
+
+DESCRIPTION
+When I try to recode columns in a data.frame and make a syntax error (typo), an
+error message usually appears in the console. RKWard also displays the error
+message, but then crashes. 
+
+STEPS TO REPRODUCE
+Minimal example: 
+
+mat <- data.frame(M1 = c(0, 1, 2, NA), M2 = c(0, 3, 0, 1))
+items <- grep("^M", colnames(mat), value = TRUE)
+# syntax error in the line below
+for (i in items) { mat[i] <- car::recode(mat[i], "0=0; NA=NA; else=1") }
+
+
+OBSERVED RESULT
+RKWard freezes with 
+
+Fehler in car::recode(mat[i], "0=0; NA=NA; else=1") : 
+  'list' Objekt kann nicht in Typ 'double' umgewandelt werden
+Fehler in options(warn = 1L, NULL) : ungültiges Argument
+Fehler: C stack usage  140729402399868 is too close to the limit
+
+EXPECTED RESULT
+
+Starting the R concole directly from the terminal, I receive the expected error
+message 
+
+Fehler in car::recode(mat[i], "0=0; NA=NA; else=1") : 
+  'list' Objekt kann nicht in Typ 'double' umgewandelt werden
+
+without the console crashing.
+
+
+
+SOFTWARE/OS VERSIONS
+Operating System: MX Linux 23.6 
+Qt: 5.15.8
+KDE Frameworks: 5.103.0
+kf5-config: 1.0
+
+ADDITIONAL INFORMATION
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Wed Nov 25 17:33:05 2026
+From: bugzilla_noreply at kde.org (Bug Janitor Service)
+Date: Wed, 25 Nov 2026 17:33:05 +0000
+Subject: [rkward] [Bug 529418] Console crashes instead of displaying an
+ appropriate error message.
+In-Reply-To: <bug-529418-197475@http.bugs.kde.org/>
+References: <bug-529418-197475@http.bugs.kde.org/>
+Message-ID: <bug-529418-197475-5ZOW7nOUMO@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=529418
+
+Bug Janitor Service <bug-janitor at kde.org> changed:
+
+           What    |Removed                     |Added
+----------------------------------------------------------------------------
+           Severity|normal                      |crash
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+

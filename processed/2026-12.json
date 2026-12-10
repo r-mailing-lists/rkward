@@ -1,0 +1,67 @@
+{
+  "list": "rkward",
+  "description": "",
+  "month": "2026-12",
+  "messages": [
+    {
+      "id": "msg-597820122b71",
+      "message_id": "<bug-529418-197475-xEcUqchiId@http.bugs.kde.org/>",
+      "from_name": "Thomas Friedrichsmeier",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-04T06:45:52Z",
+      "subject": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "subject_clean": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "in_reply_to": "<bug-529418-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-529418-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=529418\n\nThomas Friedrichsmeier <thomas.friedrichsmeier at kdemail.net> changed:\n\n           What    |Removed                     |Added\n----------------------------------------------------------------------------\n                 CC|                            |thomas.friedrichsmeier at kdem\n                   |                            |ail.net\n\n--- Comment #1 from Thomas Friedrichsmeier <thomas.friedrichsmeier at kdemail.net> ---\nCould you add some info on which version of R and RKWard you use? A convenient\nway to gather most relevant info is:\n> rk.sessionInfo()\n\nAlso, could you check whether a more recent build might already fix the issue?\nAvailable, here:\nhttps://cdn.kde.org/ci-builds/education/rkward/master/linux/\n\nThanks!\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=529418\n\nThomas Friedrichsmeier <thomas.friedrichsmeier at kdemail.net> changed:\n\n           What    |Removed                     |Added\n---------------------------",
+      "thread_id": "thread-597820122b71",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-cf23f66b975a",
+      "message_id": "<bug-529418-197475-EtrqKVBqWs@http.bugs.kde.org/>",
+      "from_name": "Sebastian Weirich",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-04T12:42:49Z",
+      "subject": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "subject_clean": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "in_reply_to": "<bug-529418-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-529418-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=529418\n\n--- Comment #2 from Sebastian Weirich <sebastian.weirich at iqb.hu-berlin.de> ---\n(In reply to Thomas Friedrichsmeier from comment #1)\n> Could you add some info on which version of R and RKWard you use? A\n> convenient way to gather most relevant info is:\n> > rk.sessionInfo()\n> \n> Also, could you check whether a more recent build might already fix the\n> issue? Available, here:\n> https://cdn.kde.org/ci-builds/education/rkward/master/linux/\n> \n> Thanks!\n\nI had observed the error in version 0.8.3 (Apr 24, 2026) with R 4.6.2. It no\nlonger occurs in the latest version of RKWard (0.8.3z+0.8.4+devel1). Thank you\nvery much for the fix!\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=529418\n\n--- Comment #2 from Sebastian Weirich <sebastian.weirich at iqb.hu-berlin.de> ---\n(In reply to Thomas Friedrichsmeier from comment #1)\n> Could you add some",
+      "thread_id": "thread-cf23f66b975a",
+      "thread_depth": 0,
+      "month": "2026-12"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-597820122b71",
+      "subject": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "message_count": 1,
+      "participants": [
+        "Thomas Friedrichsmeier"
+      ],
+      "started": "2026-12-04T06:45:52Z",
+      "last_reply": "2026-12-04T06:45:52Z",
+      "root_message_id": "msg-597820122b71"
+    },
+    {
+      "id": "thread-cf23f66b975a",
+      "subject": "[rkward] [Bug 529418] Console crashes instead of displaying an appropriate error message.",
+      "message_count": 1,
+      "participants": [
+        "Sebastian Weirich"
+      ],
+      "started": "2026-12-04T12:42:49Z",
+      "last_reply": "2026-12-04T12:42:49Z",
+      "root_message_id": "msg-cf23f66b975a"
+    }
+  ]
+}

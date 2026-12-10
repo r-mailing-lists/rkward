@@ -1,0 +1,64 @@
+From bugzilla_noreply at kde.org  Fri Dec  4 06:45:52 2026
+From: bugzilla_noreply at kde.org (Thomas Friedrichsmeier)
+Date: Fri, 04 Dec 2026 06:45:52 +0000
+Subject: [rkward] [Bug 529418] Console crashes instead of displaying an
+ appropriate error message.
+In-Reply-To: <bug-529418-197475@http.bugs.kde.org/>
+References: <bug-529418-197475@http.bugs.kde.org/>
+Message-ID: <bug-529418-197475-xEcUqchiId@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=529418
+
+Thomas Friedrichsmeier <thomas.friedrichsmeier at kdemail.net> changed:
+
+           What    |Removed                     |Added
+----------------------------------------------------------------------------
+                 CC|                            |thomas.friedrichsmeier at kdem
+                   |                            |ail.net
+
+--- Comment #1 from Thomas Friedrichsmeier <thomas.friedrichsmeier at kdemail.net> ---
+Could you add some info on which version of R and RKWard you use? A convenient
+way to gather most relevant info is:
+> rk.sessionInfo()
+
+Also, could you check whether a more recent build might already fix the issue?
+Available, here:
+https://cdn.kde.org/ci-builds/education/rkward/master/linux/
+
+Thanks!
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Fri Dec  4 12:42:49 2026
+From: bugzilla_noreply at kde.org (Sebastian Weirich)
+Date: Fri, 04 Dec 2026 12:42:49 +0000
+Subject: [rkward] [Bug 529418] Console crashes instead of displaying an
+ appropriate error message.
+In-Reply-To: <bug-529418-197475@http.bugs.kde.org/>
+References: <bug-529418-197475@http.bugs.kde.org/>
+Message-ID: <bug-529418-197475-EtrqKVBqWs@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=529418
+
+--- Comment #2 from Sebastian Weirich <sebastian.weirich at iqb.hu-berlin.de> ---
+(In reply to Thomas Friedrichsmeier from comment #1)
+> Could you add some info on which version of R and RKWard you use? A
+> convenient way to gather most relevant info is:
+> > rk.sessionInfo()
+> 
+> Also, could you check whether a more recent build might already fix the
+> issue? Available, here:
+> https://cdn.kde.org/ci-builds/education/rkward/master/linux/
+> 
+> Thanks!
+
+I had observed the error in version 0.8.3 (Apr 24, 2026) with R 4.6.2. It no
+longer occurs in the latest version of RKWard (0.8.3z+0.8.4+devel1). Thank you
+very much for the fix!
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+

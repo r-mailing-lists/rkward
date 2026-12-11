@@ -62,3 +62,194 @@ very much for the fix!
 You are receiving this mail because:
 You are the assignee for the bug.
 
+From bugzilla_noreply at kde.org  Thu Dec 10 10:49:34 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 10:49:34 +0000
+Subject: [rkward] [Bug 530135] New: obscure bug involving word highlighting
+Message-ID: <bug-530135-197475@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=530135
+
+            Bug ID: 530135
+           Summary: obscure bug involving word highlighting
+    Classification: Applications
+           Product: rkward
+      Version First unspecified
+       Reported In:
+          Platform: Ubuntu
+                OS: Linux
+            Status: REPORTED
+          Severity: minor
+          Priority: NOR
+         Component: User Interface
+          Assignee: rkward-devel at kde.org
+          Reporter: yzle at gmx.de
+  Target Milestone: ---
+
+using rkward-master-2778-linux-gcc-x86_64.AppImage
+
+DESCRIPTION
+The last highlight of a word or part of a word is displayed repeatedly, even if
+the highlight has already been cleared.
+
+STEPS TO REPRODUCE
+1. create new document
+2. add some text/code
+3. document should have more lines than viewport (you've to scroll to navigate)
+4. mark/highlight more then one character/digits/any other signs (all instances
+of the marked chars in the doc are shown)
+5. clear marking (just click everywhere else in the doc)
+6. scroll
+
+OBSERVED RESULT
+All instances of the formerly marked chars are show again.
+
+EXPECTED RESULT
+No highlighting.
+
+no problem with rkward-master-2736-linux-gcc-x86_64.AppImage
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Thu Dec 10 10:57:25 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 10:57:25 +0000
+Subject: [rkward] [Bug 530136] New: typo in displayed text when opening large
+ data.frames
+Message-ID: <bug-530136-197475@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=530136
+
+            Bug ID: 530136
+           Summary: typo in displayed text when opening large data.frames
+    Classification: Applications
+           Product: rkward
+      Version First unspecified
+       Reported In:
+          Platform: Other
+                OS: Linux
+            Status: REPORTED
+          Severity: normal
+          Priority: NOR
+         Component: User Interface
+          Assignee: rkward-devel at kde.org
+          Reporter: yzle at gmx.de
+  Target Milestone: ---
+
+using rkward-master-2778-linux-gcc-x86_64.AppImage
+
+SUMMARY
+typo in displayed text when opening large data.frames
+
+STEPS TO REPRODUCE
+1. Load or create a large dataframe. Example: new_df <-
+as.data.frame(matrix(runif(1000000, 0, 1), ncol=1000))
+2. Show workspace.
+3. Double-click on object new_df.
+
+OBSERVED RESULT
+RKWard tries to open the dataframe for editing. If the dataframe contains more
+fields than "large object warning limit" a dialog must be confirmed.
+
+text:
+Sie beabsichtigen das Objekt "new_df" zu ändern, welches sehr groß ist
+(1.000.000 Felder). RKWard wurde nicht optimiert um sehr große Objekte im
+eigenen Editor zu handhaben. Dies wird viel Speicher benötigen und kann
+(abhängig von Ihrem System) zehr langsam sein. Für große Objekte wird empfohlen
+mit der Befehlszeile zu arbeiten und die Daten in kleinere Stücke aufzuteilen.
+Andererseits, falls Sie genügend Speicher haben oder die Daten recht einfach
+sind (numerisch Daten sind einfacher zu handhaben als Faktoren) mag die
+Bearbeitung kein Problem sein. Sie können diese Warnung konfigurieren (oder
+komplett abschalten) unter Einstellungen -> RKWard einrichten -> Allgemein.
+Möchten Sie das Objekt wirklich bearbeiten?
+
+EXPECTED RESULT
+There is a typo in: "Dies wird viel Speicher benötigen und kann (abhängig von
+Ihrem System) zehr langsam sein."
+
+zehr -> sehr
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Thu Dec 10 10:57:33 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 10:57:33 +0000
+Subject: [rkward] [Bug 530136] typo in displayed text when opening large
+ data.frames
+In-Reply-To: <bug-530136-197475@http.bugs.kde.org/>
+References: <bug-530136-197475@http.bugs.kde.org/>
+Message-ID: <bug-530136-197475-BBFRQLTG0Y@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=530136
+
+Jan <yzle at gmx.de> changed:
+
+           What    |Removed                     |Added
+----------------------------------------------------------------------------
+           Platform|Other                       |Ubuntu
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Thu Dec 10 10:58:59 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 10:58:59 +0000
+Subject: [rkward] [Bug 402234] make the default action for dataframes
+ configurable
+In-Reply-To: <bug-402234-197475@http.bugs.kde.org/>
+References: <bug-402234-197475@http.bugs.kde.org/>
+Message-ID: <bug-402234-197475-lzXmROuqq9@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=402234
+
+--- Comment #1 from Jan <yzle at gmx.de> ---
+It would also be enough to have an additional “Show” button in the dialog.
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Thu Dec 10 11:26:01 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 11:26:01 +0000
+Subject: [rkward] [Bug 530135] obscure bug involving word highlighting
+In-Reply-To: <bug-530135-197475@http.bugs.kde.org/>
+References: <bug-530135-197475@http.bugs.kde.org/>
+Message-ID: <bug-530135-197475-reY2scY4yd@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=530135
+
+--- Comment #1 from Jan <yzle at gmx.de> ---
+Some more information:
+Highlighting with double-click doesn't highlight all instances of the marked
+chars, only the directly double-clicked. When scrolling after double-clicking,
+then all instances are highlighted.
+This is different from "normal" behaviour.
+No problems in Kate.
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+
+From bugzilla_noreply at kde.org  Thu Dec 10 14:50:30 2026
+From: bugzilla_noreply at kde.org (Jan)
+Date: Thu, 10 Dec 2026 14:50:30 +0000
+Subject: [rkward] [Bug 530135] obscure bug involving word highlighting
+In-Reply-To: <bug-530135-197475@http.bugs.kde.org/>
+References: <bug-530135-197475@http.bugs.kde.org/>
+Message-ID: <bug-530135-197475-kKDO73fizd@http.bugs.kde.org/>
+
+https://bugs.kde.org/show_bug.cgi?id=530135
+
+--- Comment #2 from Jan <yzle at gmx.de> ---
+Also happens in the R-console window.
+
+-- 
+You are receiving this mail because:
+You are the assignee for the bug.
+

@@ -38,6 +38,110 @@
       "thread_id": "thread-cf23f66b975a",
       "thread_depth": 0,
       "month": "2026-12"
+    },
+    {
+      "id": "msg-30d90bd928eb",
+      "message_id": "<bug-530135-197475@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T10:49:34Z",
+      "subject": "[rkward] [Bug 530135] New: obscure bug involving word highlighting",
+      "subject_clean": "[rkward] [Bug 530135] New: obscure bug involving word highlighting",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n            Bug ID: 530135\n           Summary: obscure bug involving word highlighting\n    Classification: Applications\n           Product: rkward\n      Version First unspecified\n       Reported In:\n          Platform: Ubuntu\n                OS: Linux\n            Status: REPORTED\n          Severity: minor\n          Priority: NOR\n         Component: User Interface\n          Assignee: rkward-devel at kde.org\n          Reporter: yzle at gmx.de\n  Target Milestone: ---\n\nusing rkward-master-2778-linux-gcc-x86_64.AppImage\n\nDESCRIPTION\nThe last highlight of a word or part of a word is displayed repeatedly, even if\nthe highlight has already been cleared.\n\nSTEPS TO REPRODUCE\n1. create new document\n2. add some text/code\n3. document should have more lines than viewport (you've to scroll to navigate)\n4. mark/highlight more then one character/digits/any other signs (all instances\nof the marked chars in the doc are shown)\n5. clear marking (just click everywhere else in the doc)\n6. scroll\n\nOBSERVED RESULT\nAll instances of the formerly marked chars are show again.\n\nEXPECTED RESULT\nNo highlighting.\n\nno problem with rkward-master-2736-linux-gcc-x86_64.AppImage\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n            Bug ID: 530135\n           Summary: obscure bug involving word highlighting\n    Classification: Applications\n           Product: rkward\n      Ve",
+      "thread_id": "thread-30d90bd928eb",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-4ef3ba58e7fb",
+      "message_id": "<bug-530136-197475@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T10:57:25Z",
+      "subject": "[rkward] [Bug 530136] New: typo in displayed text when opening large data.frames",
+      "subject_clean": "[rkward] [Bug 530136] New: typo in displayed text when opening large data.frames",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=530136\n\n            Bug ID: 530136\n           Summary: typo in displayed text when opening large data.frames\n    Classification: Applications\n           Product: rkward\n      Version First unspecified\n       Reported In:\n          Platform: Other\n                OS: Linux\n            Status: REPORTED\n          Severity: normal\n          Priority: NOR\n         Component: User Interface\n          Assignee: rkward-devel at kde.org\n          Reporter: yzle at gmx.de\n  Target Milestone: ---\n\nusing rkward-master-2778-linux-gcc-x86_64.AppImage\n\nSUMMARY\ntypo in displayed text when opening large data.frames\n\nSTEPS TO REPRODUCE\n1. Load or create a large dataframe. Example: new_df <-\nas.data.frame(matrix(runif(1000000, 0, 1), ncol=1000))\n2. Show workspace.\n3. Double-click on object new_df.\n\nOBSERVED RESULT\nRKWard tries to open the dataframe for editing. If the dataframe contains more\nfields than \"large object warning limit\" a dialog must be confirmed.\n\ntext:\nSie beabsichtigen das Objekt \"new_df\" zu ändern, welches sehr groß ist\n(1.000.000 Felder). RKWard wurde nicht optimiert um sehr große Objekte im\neigenen Editor zu handhaben. Dies wird viel Speicher benötigen und kann\n(abhängig von Ihrem System) zehr langsam sein. Für große Objekte wird empfohlen\nmit der Befehlszeile zu arbeiten und die Daten in kleinere Stücke aufzuteilen.\nAndererseits, falls Sie genügend Speicher haben oder die Daten recht einfach\nsind (numerisch Daten sind einfacher zu handhaben als Faktoren) mag die\nBearbeitung kein Problem sein. Sie können diese Warnung konfigurieren (oder\nkomplett abschalten) unter Einstellungen -> RKWard einrichten -> Allgemein.\nMöchten Sie das Objekt wirklich bearbeiten?\n\nEXPECTED RESULT\nThere is a typo in: \"Dies wird viel Speicher benötigen und kann (abhängig von\nIhrem System) zehr langsam sein.\"\n\nzehr -> sehr\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=530136\n\n            Bug ID: 530136\n           Summary: typo in displayed text when opening large data.frames\n    Classification: Applications\n           Product: r",
+      "thread_id": "thread-4ef3ba58e7fb",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-27c28230f3c3",
+      "message_id": "<bug-530136-197475-BBFRQLTG0Y@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T10:57:33Z",
+      "subject": "[rkward] [Bug 530136] typo in displayed text when opening large data.frames",
+      "subject_clean": "[rkward] [Bug 530136] typo in displayed text when opening large data.frames",
+      "in_reply_to": "<bug-530136-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-530136-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=530136\n\nJan <yzle at gmx.de> changed:\n\n           What    |Removed                     |Added\n----------------------------------------------------------------------------\n           Platform|Other                       |Ubuntu\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=530136\n\nJan <yzle at gmx.de> changed:\n\n           What    |Removed                     |Added\n---------------------------------------------------------------------",
+      "thread_id": "thread-4ef3ba58e7fb",
+      "thread_depth": 1,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-dd432142fd36",
+      "message_id": "<bug-402234-197475-lzXmROuqq9@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T10:58:59Z",
+      "subject": "[rkward] [Bug 402234] make the default action for dataframes configurable",
+      "subject_clean": "[rkward] [Bug 402234] make the default action for dataframes configurable",
+      "in_reply_to": "<bug-402234-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-402234-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=402234\n\n--- Comment #1 from Jan <yzle at gmx.de> ---\nIt would also be enough to have an additional “Show” button in the dialog.\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=402234\n\n--- Comment #1 from Jan <yzle at gmx.de> ---\nIt would also be enough to have an additional “Show” button in the dialog.\n\n-- \nYou are receiving this mail be",
+      "thread_id": "thread-dd432142fd36",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-fafadcb83d84",
+      "message_id": "<bug-530135-197475-reY2scY4yd@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T11:26:01Z",
+      "subject": "[rkward] [Bug 530135] obscure bug involving word highlighting",
+      "subject_clean": "[rkward] [Bug 530135] obscure bug involving word highlighting",
+      "in_reply_to": "<bug-530135-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-530135-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n--- Comment #1 from Jan <yzle at gmx.de> ---\nSome more information:\nHighlighting with double-click doesn't highlight all instances of the marked\nchars, only the directly double-clicked. When scrolling after double-clicking,\nthen all instances are highlighted.\nThis is different from \"normal\" behaviour.\nNo problems in Kate.\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n--- Comment #1 from Jan <yzle at gmx.de> ---\nSome more information:\nHighlighting with double-click doesn't highlight all instances of the marked\nchars, onl",
+      "thread_id": "thread-30d90bd928eb",
+      "thread_depth": 1,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-a197fded4a19",
+      "message_id": "<bug-530135-197475-kKDO73fizd@http.bugs.kde.org/>",
+      "from_name": "Jan",
+      "from_email_hash": "ae0a69017ff9e98cb21245867dc874a3d4bec532f6a86a7e77b4ca2cd5b6df55",
+      "date": "2026-12-10T14:50:30Z",
+      "subject": "[rkward] [Bug 530135] obscure bug involving word highlighting",
+      "subject_clean": "[rkward] [Bug 530135] obscure bug involving word highlighting",
+      "in_reply_to": "<bug-530135-197475@http.bugs.kde.org/>",
+      "references": [
+        "<bug-530135-197475@http.bugs.kde.org/>"
+      ],
+      "body_plain": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n--- Comment #2 from Jan <yzle at gmx.de> ---\nAlso happens in the R-console window.\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the bug.",
+      "body_snippet": "https://bugs.kde.org/show_bug.cgi?id=530135\n\n--- Comment #2 from Jan <yzle at gmx.de> ---\nAlso happens in the R-console window.\n\n-- \nYou are receiving this mail because:\nYou are the assignee for the b",
+      "thread_id": "thread-30d90bd928eb",
+      "thread_depth": 1,
+      "month": "2026-12"
     }
   ],
   "threads": [
@@ -62,6 +166,39 @@
       "started": "2026-12-04T12:42:49Z",
       "last_reply": "2026-12-04T12:42:49Z",
       "root_message_id": "msg-cf23f66b975a"
+    },
+    {
+      "id": "thread-30d90bd928eb",
+      "subject": "[rkward] [Bug 530135] New: obscure bug involving word highlighting",
+      "message_count": 3,
+      "participants": [
+        "Jan"
+      ],
+      "started": "2026-12-10T10:49:34Z",
+      "last_reply": "2026-12-10T14:50:30Z",
+      "root_message_id": "msg-30d90bd928eb"
+    },
+    {
+      "id": "thread-4ef3ba58e7fb",
+      "subject": "[rkward] [Bug 530136] New: typo in displayed text when opening large data.frames",
+      "message_count": 2,
+      "participants": [
+        "Jan"
+      ],
+      "started": "2026-12-10T10:57:25Z",
+      "last_reply": "2026-12-10T10:57:33Z",
+      "root_message_id": "msg-4ef3ba58e7fb"
+    },
+    {
+      "id": "thread-dd432142fd36",
+      "subject": "[rkward] [Bug 402234] make the default action for dataframes configurable",
+      "message_count": 1,
+      "participants": [
+        "Jan"
+      ],
+      "started": "2026-12-10T10:58:59Z",
+      "last_reply": "2026-12-10T10:58:59Z",
+      "root_message_id": "msg-dd432142fd36"
     }
   ]
 }
